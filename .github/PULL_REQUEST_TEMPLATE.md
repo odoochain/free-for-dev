@@ -25,11 +25,10 @@
  ### Services we do not accept
 
    * cPanel like PHP + MySQL hosting services.
-   * Free dns services that are generic frontends to CloudFlare or similar
+   * Free dns services
    * Services that are verbatim copy pastes of others while adding no value
    * Fake / Temporary / Ephemeral email generators, we have enough of those
-   * Generic developer "toolbox" sites - format converters, calculators etc,
-     we have too many already and more will not add value
+   * Sites that are purely client-side or purely in-brower
 -->
 
 ## Requirements
@@ -43,6 +42,7 @@
  * [ ] The submission mentions what is free
  * [ ] The submission is not already present in the list
  * [ ] The service has contact details of those running it and a privacy policy
+ * [ ] This is not a browser only or client-side only product
 
 <!--
  Contributing here is very easy, but does require attention to details.
