@@ -17,17 +17,18 @@ is no build system, linter, or test suite.
 
 ## Repository layout
 
- * `README.md` — the entire content of the site (~1,660 lines): a table of
-   contents followed by category sections listing services and their free-tier
-   limits. This is the file contributors edit.
+ * `README.md` — the entire content of the site: a table of contents followed
+   by category sections listing services and their free-tier limits. This is
+   the file contributors edit.
  * `index.html` — docsify SPA configuration (Vue theme, search plugin,
    dark/light theme, Google Analytics, meta tags). It loads README.md at
    runtime; there is no client-side build step.
  * `CNAME` — custom domain `free-for.dev`.
  * `logo.webp` — site logo and social-preview image.
  * `.github/PULL_REQUEST_TEMPLATE.md` — mandatory checklist for new submissions.
- * `CONTRIBUTING.md`, `CODE_OF_CONDUCT.md`, `CLAUDE.md` — contribution rules
-   and AI policy (CLAUDE.md mirrors this file).
+ * `CONTRIBUTING.md`, `CODE_OF_CONDUCT.md` — contribution rules and AI policy.
+ * `CLAUDE.md` — still the original short AI policy; it does not include the
+   sections in this file.
 
 ## Development commands
 
