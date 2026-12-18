@@ -1,6 +1,8 @@
 # 免费 AI 额度篇
 
 > 本篇分两部分：**第一部分**整理自本项目 `README.md` 的 Generative AI、Code Generation 等分类；**第二部分**补充自 VibeFather 免费 AI 额度页（https://vibefather.ai/zh/free-ai）。额度随时变化，使用前请以官网为准；标记「待核实」的为官网未直接给出数字或第三方汇总信息。
+>
+> 核验说明：第二部分直接解析页面 HTML 获取，已覆盖该页"必领精选"全部 **55 个平台卡片**（含 AMD 开发者云、NVIDIA NIM、硅基流动、魔搭、GroqCloud、SambaNova、Cohere、Hugging Face、可灵/即梦、Suno、创业/学生算力券等）；WebFetch 抓取正文会漏掉卡片与折叠区，不可依赖。
 
 ## 第一部分：本项目收录（free-for.dev）
 
@@ -46,42 +48,88 @@
 
 ## 第二部分：VibeFather 补充
 
-> 以下为该站点（第三方汇总）整理的**官方大厂免费额度/编程套餐**。其中「重置规则」等动态信息时效性强，务必以官方渠道为准。
+> 以下为该站点（第三方汇总）"必领精选"全部 **55 个平台卡片**的完整整理（直接解析页面 HTML 获取，WebFetch 抓取正文会漏掉折叠/卡片区）。所有信息均为第三方汇总、时效性强，务必以官方渠道为准；标注「需海外」的多需科学上网，「免绑卡 · 国内直连」为最省心档。
 
-### 一、官方免费层 / 永久免费 API（免绑卡优先）
+### 一、免费大模型 API / 算力（免绑卡优先）
 
-| 平台 | 免费层 / 零元起步 | 常规重置 | 官网 |
-| --- | --- | --- | --- |
-| **AMD 开发者云**（含 Token Factory） | **约 ¥720（$100）AMD MI300X 显卡云算力券**（激活后 30 天有效）+ Token Factory 每日免费大模型 API 配额（当前每日 $1，开"双倍积分"可升至 $2）；注册赠 150 开发者积分（1 积分 = 1 小时 Radeon Cloud 算力，每日最多兑 20 小时）。不用绑卡、国内直连 | 显卡券 30 天有效 · Token Factory 每日刷新 | amd.com（开发者云） |
-| Claude（Anthropic） | 网页免费对话；老客 `/passes` 可领官方 7 天 Pro 试用 | 每 5 小时 + 每周 | claude.com/pricing |
-| ChatGPT + Codex（OpenAI） | ChatGPT 免费版限量前沿模型消息 | 5h 滚动 + 7 天周重置 | chatgpt.com/pricing |
-| Google Antigravity + AI Studio | IDE/agy 免费预览额度（承接原 Gemini CLI 免费通道）+ AI Studio 免费 API 层 | 滚动刷新 + 太平洋午夜重置 | aistudio.google.com/docs/pricing |
-| Grok Build（xAI，原 Cursor） | 基础免费版（限额对话/生图，不公示固定次数） | 每周重置 | grok.com/pricing |
-| GitHub Copilot | 免费版 **2000 次补全 + 150 AI 积分**（免绑卡）；学生版无限补全 + 200 积分/月 | 每月 1 日 UTC 重置 | github.com/features/copilot/plans |
-| Windsurf（Cognition） | 免费版无限行内编辑 + Tab 补全 + 轻量 Agent 额度 | 每日 / 每周 | devin.ai/pricing |
-| 智谱 GLM Coding Plan（Zhipu） | 开放平台 **GLM-Flash API 永久免费** + 新人千万 Token（Coding Plan 本身为付费积分套餐） | 5h 滚动 + 7 天积分池 | bigmodel.cn/glm-coding |
-| Kimi Code（Moonshot） | 网页/App 免费 + 开放平台新客体验金 | 每 5 小时恢复 + 月度池 | kimi.com |
-| MiniMax（M Plan） | 注册开放平台送初始体验额度 | 5 小时 + 周窗口 | platform.minimax.cn |
-| 阿里云百炼（Alibaba Cloud） | 按量付费新客各模型独立领 **100 万免费 Token**（90 天，北京地域） | 按月重置 | aliyun.com/benefit/scene/tokenplan |
-| 火山引擎方舟（ByteDance） | 新用户分模型 50 万起免费包 + 指定模型每日免费额度 | 每 5 小时 + 每月 | console.volcengine.com/ark |
-| Trae AI（ByteDance） | 免费版**每月 500 积分**（无需绑卡） | 月/周/日三重周期 | trae.ai |
-| Qwen Code CLI（Alibaba） | 开源 Apache-2.0 终端 Agent；原 OAuth 免费通道已下线，现可接百炼单模型 100 万 Token 试用包（90 天）、魔搭每日额度 | 依所接服务 | github.com/QwenLM/qwen-code |
-| OpenCode | 100% 免费开源（MIT）终端/桌面/IDE 代理，自带任意 API key | 无统一周期（依上游） | opencode.ai |
-| Kiro（AWS） | 免费层**每月 50 积分** + 500 新手积分（30 天有效） | 按自然月重置 | kiro.dev/pricing |
+| 平台 | 免费额度（页面原文要点） | 备注 |
+| --- | --- | --- |
+| **AMD 开发者云** | 约 **¥720（$100）AMD MI300X 显卡云算力券**（激活后 30 天有效）+ Token Factory **每日免费大模型 API 配额**（当前每日 $1，开"双倍积分"可升至 $2）；注册赠 150 开发者积分（1 积分 = 1 小时 Radeon Cloud 算力，每日最多兑 20 小时） | 国内直连 · 免绑卡 |
+| AI Studio（Google） | 每天 250–1000 次 Gemini API，永久刷新 | 需海外 · 勿传涉密代码 |
+| OpenRouter | 所有 `:free` 模型共享每日 50 次；一次性充值满 $10 后永久提至每日 1000 次；RPM 随余额浮动（免费层 1–20） | 需海外 |
+| NVIDIA NIM | 注册领约 1000 原型积分（约 40 RPM），直连 100+ 开源模型 | 国内直连 |
+| GroqCloud | 每模型每天 100 次极速 Llama/Qwen + Whisper 转写（10 RPM / 20 万 TPD） | 需海外 |
+| SambaNova Cloud | 注册送 $5（约 3 个月）+ 永久免费层：每模型 20 RPM / 20 次/天 / 20 万 Token/天 | 需海外 |
+| Cohere | 每月 1000 次 Rerank 重排与向量接口 | 需海外 |
+| Hugging Face | 免费 ZeroGPU：最多同时 2 个空间，每日共享约 4 分钟 A10G；不含 Serverless 推理额度 | 需海外 |
+| 硅基流动 | 实名领约 ¥14–16（约 2000 万 Token）体验金 + 多款永久免费向量/语音/OCR/轻量模型 | 国内直连 |
+| 魔搭社区（ModelScope） | 每天最高 250 魔粒（登录 200 + 绑阿里云 50，当日清零），约 125–500 次/天 | 国内直连 |
+| 阿里云百炼 | Qwen、DeepSeek 等数十款模型各 100 万 Token（合计破千万，90 天有效） | 国内直连 |
+| 火山引擎方舟 | 每模型一次性 50 万 Token + 每日 50 万 Token（新 Key 生效，UTC+8 零点重置） | 国内直连 |
+| 腾讯云 | Hunyuan-Lite 永久 ¥0 + 新客多模型百万级 Token 资源包 | 国内直连 |
+| 百度智能云千帆 | ERNIE Speed/Lite 长期免费 + 新用户多模型资源包 | 国内直连 |
+| 讯飞星火开放平台 | Spark Lite 永久免费无限 Token（按并发限流）+ Pro/Max 新客百万级体验包 | 国内直连 |
+| 阶跃星辰开放平台 | 免费 15 天 Step Plan Mini，API 全功能；额度用尽自动续 15 天，邀请好友最高叠加至 90 天 | 国内直连 |
+| DeepSeek 官方 | 满血深度思考 + 联网搜索免费，并可装开源 dsh Agent 编排器 | 国内直连 |
+| Moonshot AI（Kimi） | 网页/App 免费；API 需邮箱+手机+身份证实名；¥15 体验金仅对已实名用户发放 | 国内直连 |
+| xAI Grok | 网页每 2 小时免费对话；开发者开启数据共享可领最高 $150/月 API 额度（需先消费满 $5） | 需海外 · 勿传涉密代码 |
+| OpenAI API | 符合资格 Tier 1–5 组织每日领 25 万–100 万旗舰 + 250 万–1000 万轻量 Token | 需海外 · 勿传涉密代码 |
+| Cerebras | 新账号绑卡验证领约 ¥36（$5）30 天极速推理赠金（日限 100 万 Token） | 需海外 |
+| Cloudflare Workers AI | 每天 10,000 Neurons（UTC 0 点重置），超出按 $0.011/千 Neurons | 国内直连 |
 
-### 二、第三方免费模型聚合（该页顶部展示）
+### 二、AI 编程工具 / 助手
 
-- **免绑卡永久免费领**：每模型每天 100 次，极速 Llama/Qwen 与 Whisper 语音转写（每模型独立配额，10 RPM / 20 万 TPD）——VibeFather 页面宣称，具体平台未在抓取内容中明示，**待核实**。
-- 页面顶部模型列表含多个 `:free` 后缀模型（如 `z-ai/glm-5.3:free`、`scaledown/toolcall-fast:free`、`nvidia/nemotron-3-ultra-550b-a55b:free` 等），多数经 OpenRouter 类聚合提供，**免费但受速率限制**。
+| 平台 | 免费额度（页面原文要点） | 备注 |
+| --- | --- | --- |
+| AWS Kiro | 每月 50 次 Agent 编程积分 + 新注册额外赠额 | 需海外 |
+| 智谱 GLM | GLM-Flash 永久无限调用 API + 新人 2000 万 Token | 国内直连 |
+| MiniMax | M4 免费额度仅限新注册用户及活跃付费会员；试用期过与 Teams 账户无免费额度 | 国内直连 |
+| GitHub 学生包 | Copilot Student 无限行内补全 + 每月 200 AI 积分 + JetBrains 全家桶 + ¥1400+ 云/域名券 | 学生专享 |
+| Anthropic | 官方邀请链接获 7 天完整 Pro + Claude Code 权限（仅限全新账号） | 需海外 |
+| Lovable | 每天 5 次全栈网站生成（每月最高 30 次） | 需海外 |
+| Trae · Qoder · Lingma | Trae 每月约 500 积分 + 免费 SOLO 模式；Qoder 与通义灵码个人免费版 | 国内直连 |
+| Vercel v0 | 每日 7 次免费 UI 生成；无金额型额度；Hobby 托管仍可用 | 需海外 |
+| Bolt.new | 每天 30 万 Token、每月 100 万 Token；含公开/私有项目、最多 3 协作者及托管 | 需海外 |
+| Gemini Notebook | 100 个笔记本，每本最多 50 资料源；约每 5 小时刷新配额并设周上限 | 需海外 |
+| CodeBuddy & Baidu Comate | 腾讯 CodeBuddy 每月 500 免费基础积分（可签到加赠）+ 百度 Comate 个人免费版 | 国内直连 |
+| Zhipu AI（订阅附赠） | 订阅 GLM Coding Plan Pro/Max 附赠视觉理解、联网搜索、网页读取 MCP 工具 | 国内直连 |
 
-### 三、学生 / 创业算力券（该页 FAQ 提及，待核实）
+### 三、创意生成（图像 / 视频 / 语音 / 音乐）
 
-- GitHub Student Developer Pack：Copilot Student 无限补全 + 每月 200 AI 积分、JetBrains 全家桶等。
-- AWS Kiro 学生版：SheerID 认证免费 1 年、每月 1000 积分。
-- Zed 学生免费 1 年 Pro；Azure for Students 免绑卡 12 个月约 $100 额度。
-- 中国大陆高校：阿里云云工开物 ¥300/年抵扣金、腾讯云校园特惠算力等。
+| 平台 | 免费额度（页面原文要点） | 备注 |
+| --- | --- | --- |
+| Recraft | 每天 30–50 积分，免费生成可编辑 SVG 矢量图标与品牌插画 | 需海外 |
+| 可灵 AI & 即梦 | 可灵每日 66 灵感值（月约 1980）；即梦每日登录约 60–100 积分（当日清零） | 国内直连 |
+| MiniMax Hailuo & Vidu | 每日 10 次基础生成（可累计 30）、100 贝壳、4 次高清模板试用，免绑卡 | 国内直连 |
+| ElevenLabs & Fish Audio | ElevenLabs 每月 10,000 免费字符 + Fish Audio 免费配音额度 | 国内直连 |
+| Suno | 每日 50 积分（约 10 首），在线试听分享不限，含终身 7 次免费导出 | 需海外 |
+| Coze · Dify · Gamma | 扣子每日 500 资源点 + Dify 200 次沙盒 + Gamma 400 免费 PPT 积分 | 国内直连 |
+| Perplexity & Feishu AI | Perplexity 每日免费 Pro 检索 + 飞书多维表格日常 AI 额度 | 国内直连 |
+| Kaggle · Colab · Oracle | Kaggle 每周 30 小时 GPU + Colab 免费 T4 + Oracle 永久免费 2C12G ARM 主机 | 需海外 |
 
-### 四、近期"官方放水"动态（时效性强，待核实）
+### 四、学生 / 创业算力券（多为"最高可申"，需资质）
+
+| 平台 | 免费额度（页面原文要点） | 备注 |
+| --- | --- | --- |
+| 微软创业扶持（Founders Hub） | 免融资领约 ¥7,200–¥3.6 万起（最高约 ¥100 万）Azure 额度 | 国内直连 |
+| Google Cloud for Startups | 无融资自申约 ¥1.4 万起；获投 AI 创业最高约 ¥140 万–¥250 万算力补贴 | 需海外 |
+| Kiro & Zed 学生 | 认证学生 0 元领 1 年 AWS Kiro（每月 1000 Agent 积分）+ 1 年 Zed Pro（含每月约 ¥72 AI 额度） | 学生专享 |
+| Microsoft Azure（学生） | 全日制大学生免绑卡得 $100 Azure 额度 + 20+ 服务每月免费（12 个月）+ 65+ 永久免费服务 | 学生专享 |
+| Alibaba & Tencent EDU | 阿里云云工开物 ¥300/年抵扣金 + Qoder CN 学生 1 个月专业版 + ¥50 AI 通用券 + 腾讯云校园特惠 | 学生专享 |
+| AWS Activate | 自力更生 Founders 档约 ¥7,200（免融资）；孵化器/VC 推荐最高约 ¥72 万 | 国内直连 |
+| Anthropic for Startups | 最高约 $45,000 折扣与算力券，但**当前批次已满额、新申请暂停** | 需海外 |
+| Google Cloud Free Trial | 约 ¥2,100（$300）算力券（90 天有效），可调 Vertex AI 托管 Gemini/Claude | 需海外 |
+| MLH 全球黑客松 | 活动期间免费领 AI 编程工具与云算力临时体验权限 | 需海外 |
+| Cloudflare for Startups | 分层年度额度最高 $350K（自筹 $10K / 融资 <$5M $100K / 融资 $5M+ $350K），核心安全/网络功能免费 | 国内直连 |
+| NVIDIA Inception · CN Cloud Startups | NVIDIA 免费创业权益 + 阿里云/腾讯云/火山引擎最高 ¥10 万–¥100 万创业云券 | 国内直连 |
+| 独立开发基础设施组合券 | PostHog 约 ¥36 万（成立 2 年内可申）+ Vercel / MongoDB Atlas 创业包 | 需海外 |
+| Bailian & Ark（限时特惠） | 火山方舟 Lite 首月 ¥9.9（月 1.8 万次请求）+ 百炼 Token Plan Lite 首月 5 折 ¥19.5 | 国内直连 |
+
+### 五、平台分类索引（该页统计）
+
+页面自述收录分布：**必领精选 55 · 免费 API 23 · 编程与工具 20 · 额度重置雷达 12 · 学生与创业 12 · 编程套餐比价 15**。上表已覆盖"必领精选"全部 55 个卡片；编程套餐比价（Claude/ChatGPT/Gemini/Grok/Copilot/Windsurf/GLM/Kimi/MiniMax/百炼/方舟/Trae/Qwen Code/OpenCode/Kiro 等 15 项）见下一节说明与官网。
+
+### 六、近期"官方放水"动态（时效性强，待核实）
 
 VibeFather 设有"额度重置雷达"，记录各家全局重置/限时加赠，例如：Codex 全局配额重置、智谱 GLM 赠送 1 亿 GLM-5.4 Tokens、Google Antigravity 全员 Gemini 额度重置、GitHub Copilot 月度重置等。此类信息为**动态事件**，请以各官方公告为准。
 
