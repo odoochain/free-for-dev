@@ -52,6 +52,7 @@
 
 | 平台 | 免费层 / 零元起步 | 常规重置 | 官网 |
 | --- | --- | --- | --- |
+| **AMD 开发者云**（含 Token Factory） | **约 ¥720（$100）AMD MI300X 显卡云算力券**（激活后 30 天有效）+ Token Factory 每日免费大模型 API 配额（当前每日 $1，开"双倍积分"可升至 $2）；注册赠 150 开发者积分（1 积分 = 1 小时 Radeon Cloud 算力，每日最多兑 20 小时）。不用绑卡、国内直连 | 显卡券 30 天有效 · Token Factory 每日刷新 | amd.com（开发者云） |
 | Claude（Anthropic） | 网页免费对话；老客 `/passes` 可领官方 7 天 Pro 试用 | 每 5 小时 + 每周 | claude.com/pricing |
 | ChatGPT + Codex（OpenAI） | ChatGPT 免费版限量前沿模型消息 | 5h 滚动 + 7 天周重置 | chatgpt.com/pricing |
 | Google Antigravity + AI Studio | IDE/agy 免费预览额度（承接原 Gemini CLI 免费通道）+ AI Studio 免费 API 层 | 滚动刷新 + 太平洋午夜重置 | aistudio.google.com/docs/pricing |
